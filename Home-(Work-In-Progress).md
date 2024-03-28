@@ -17,11 +17,8 @@ ACRS holds significant potential for various applications, including aircraft sp
 * This project aligns with my passion in aviation and combines my IT skills with aviation experience.
 
 
-# Getting Started: Provide a quick guide on how to get started with your project, including instructions for setting up the development environment and accessing resources.
-
 # Links to Important Pages: Highlight any key pages or sections that visitors might find useful, such as the Project Overview, Dataset, Model Architecture, etc.
 
-# Contributing Guidelines: Encourage visitors to contribute to the project by providing guidelines for contributing, submitting bug reports, or suggesting enhancements.
 
 # License Information: Mention the project's license (e.g., MIT License) and provide a link to the License page for more details.
 
