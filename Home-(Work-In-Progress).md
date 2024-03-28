@@ -9,7 +9,6 @@ Our project serves multiple purposes: to deepen our understanding of CNNs and th
 
 ACRS holds significant potential for various applications, including aircraft spotting, flight tracking, airport security, and aviation research. By accurately identifying aircraft types from images, our system has the capacity to enhance safety, efficiency, and decision-making processes within the aviation sector.
 
-# Table of Contents: Create a table of contents that lists the main sections or pages available in your Wiki. You can use hyperlinks to directly link to each section/page.
 
 # Introduction: 
 * Learning and using Python and other necessary languages to train an AI to recognize various planes around the world from all different eras. 
